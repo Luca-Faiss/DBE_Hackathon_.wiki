@@ -5,5 +5,8 @@ Hybrid Veranstaltungen bringen verschiedene, neue Probleme mit sich. Die Remote-
 ![](https://github.com/Luca-Faiss/DBE_Hackathon_/blob/50bb741e6ec1374355a92f7dc0e5a56f2572fb51/Bilder/Medienbruch_Remote_Pr%C3%A4senz.png)
 
 ## 2.2 Lösungsidee
+Die grundsätzliche Idee hinter unserem Projekt besteht in der automatischen Initiierung bzw. des Beitritts eines Zoom-Meetings, sobald ein Student vor Ort am HHZ den "Have a break" Raum betritt. Getriggert wird das Meeting und die Erkennung des Betreten des Raumes mittels RFID Chips die eingelesen werden. Hierzu kann zum Beispiel der Studentenausweis ausgelesen werden, ohne das ein Student aktiv seinen Ausweis an ein RFID-Lesegerät halten muss.
+Gleichzeitig werden mit dem Start des Meetings alle anderen Studenten, z.B. des Kurses über das Zoom-Meeting informiert und können entscheiden ob sie beitreten möchten. 
+Bisher sind die einzigen anderen Kommunikationswege die den Studenten in Hybridveranstaltung zum gegenseitigen Austausch zur Verfügung stehen, Textnachrichten oder das manuelle Starten von Video-Konferenzen über diverse Systeme. Dies führt allerdings zu einem Medienbruch, welcher mit erheblichem Zeitaufwand verbunden ist und einen "normalen" Pausenablauf der Studenten vor Ort stört. 
 
 
