@@ -9,5 +9,6 @@ Die grundsätzliche Idee hinter unserem Projekt besteht in der automatischen Ini
 Gleichzeitig werden mit dem Start des Meetings alle anderen Studenten, z.B. des Kurses über das Zoom-Meeting informiert und können entscheiden ob sie beitreten möchten. 
 Bisher sind die einzigen anderen Kommunikationswege die den Studenten in Hybridveranstaltung zum gegenseitigen Austausch zur Verfügung stehen, Textnachrichten oder das manuelle Starten von Video-Konferenzen über diverse Systeme. Dies führt allerdings zu einem Medienbruch, welcher mit erheblichem Zeitaufwand verbunden ist und einen "normalen" Pausenablauf der Studenten vor Ort stört. 
 
+### Formel nach E. Fleisch
 ![](https://github.com/Luca-Faiss/DBE_Hackathon_/blob/3a8ecb902b63e4f404ae3c0d83693308b96e3119/Bilder/Fleisch_Formel.png)
 
