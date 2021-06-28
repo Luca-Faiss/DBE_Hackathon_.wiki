@@ -12,5 +12,5 @@ Bisher sind die einzigen anderen Kommunikationswege die den Studenten in Hybridv
 ### Formel nach E. Fleisch
 ![](https://github.com/Luca-Faiss/DBE_Hackathon_/blob/3a8ecb902b63e4f404ae3c0d83693308b96e3119/Bilder/Fleisch_Formel.png)
 
-Die Anwendung der "Fleischformel" verdeutlicht Bildhaft die Kombination des physischen Objekts in Form des "Have a break" Raumes
+Die Anwendung der "Fleischformel" verdeutlicht Bildhaft die Kombination des physischen Objekts in Form des "Have a break" Raumes und der IT in Form des Laptops mit der installierten Zoom-Software. Der Raum stellt einen Ort für das verbringen der Pause der Studenten zur Verfügung. Mit Hilfe des bereitgestellten Services, der wie oben beschrieben automatisch ein Zoom-Meeting startet oder einem bereits bestehenden Meeting beitritt ermöglicht eine leichtere Kommunikation zwischen vor Ort- und Remote-Teilnehmern. 
 
