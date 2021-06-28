@@ -1,1 +1,1 @@
-![](<img width="661" alt="Virtueller_Pausenraum_BPMN_pic" src="https://user-images.githubusercontent.com/86594174/123618032-1c3c8b80-d808-11eb-8a9d-e5ec54848335.png">)
+``![](<img width="661" alt="Virtueller_Pausenraum_BPMN_pic" src="https://user-images.githubusercontent.com/86594174/123618032-1c3c8b80-d808-11eb-8a9d-e5ec54848335.png">)
