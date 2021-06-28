@@ -1,1 +1,1 @@
-``![](<img width="661" alt="Virtueller_Pausenraum_BPMN_pic" src="https://user-images.githubusercontent.com/86594174/123618032-1c3c8b80-d808-11eb-8a9d-e5ec54848335.png">)
+![](https://github.com/Luca-Faiss/DBE_Hackathon_/blob/81e73a2fa20d8fd28d5a161596f2df8d010e7b81/Bilder/Virtueller_Pausenraum_BPMN_pic.png)
