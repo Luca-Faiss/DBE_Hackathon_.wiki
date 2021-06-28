@@ -3,7 +3,7 @@ Hallo und herzlich Willkommen im Wiki des IoT Hackathon Teams "Insert Name Here"
 ***
 ## Inhaltsverzeichnis
 1. Einleitung
-2. [[Konzept/Projektidee]]
+2. [[Servicekonzept]]
 3. Vorstellung der Teammitglieder und der Verantwortlichkeiten
 4. IoT Prinzipien und IoT Kommunikation
 5. MVP 
