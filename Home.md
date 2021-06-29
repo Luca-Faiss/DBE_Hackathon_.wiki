@@ -8,4 +8,5 @@ Hallo und herzlich Willkommen im Wiki des IoT Hackathon Teams "Virtueller Pausen
 [[4. Servicekonzept]] <br>
 [[5. IoT Design Prinzipien]] <br>
 [[6. Implementierung des Prototyps]] <br>
+[[7. Ausblick]] <br>
 
