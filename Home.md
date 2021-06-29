@@ -7,5 +7,5 @@ Hallo und herzlich Willkommen im Wiki des IoT Hackathon Teams "Insert Name Here"
 [[3. Projektidee]] <br>
 [[4. Servicekonzept]] <br>
 [[5. IoT Design Prinzipien]] <br>
-[[6. IoT Kommunikation]] <br>
-[[7. MVP]] <br>
+[[6. Implementierung des Prototyps]] <br>
+
